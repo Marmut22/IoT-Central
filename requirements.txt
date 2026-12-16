@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic-settings
+paho-mqtt
+python-dotenv
+pytest
+httpx

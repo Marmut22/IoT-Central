@@ -1,0 +1,8 @@
+{
+    "ESP32-001": {
+        "name": "ESP32 Sensor Node 001",
+        "device_type": "ESP32",
+        "status": "registered",
+        "registered_at": "2026-12-16T12:35:01.675940+00:00"
+    }
+}
